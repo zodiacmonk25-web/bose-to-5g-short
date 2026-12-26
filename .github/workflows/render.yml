@@ -16,15 +16,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
       - name: Install FFmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install Edge TTS
+        run: python -m pip install --upgrade edge-tts
       - run: npm install
+      - name: Generate English female narration
+        run: python scripts/generate_voice.py
       - name: Render seven scenes
         run: npm run render-scenes
-      - name: Assemble MP4
+      - name: Assemble narrated MP4
         run: npm run assemble
       - uses: actions/upload-artifact@v4
         with:
-          name: the-invisible-waves-picture
-          path: out/the-invisible-waves-picture.mp4
+          name: the-invisible-waves-narrated
+          path: out/the-invisible-waves-narrated.mp4
           retention-days: 14
