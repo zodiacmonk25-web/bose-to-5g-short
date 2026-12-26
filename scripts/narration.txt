@@ -1,0 +1,17 @@
+Do you know the starting point of 5G?
+
+The story reaches back more than a century, to an Indian scientist exploring a hidden world of electromagnetic waves.
+
+His name was Jagadish Chandra Bose. At Presidency College in Calcutta, he set out to generate, guide and detect extremely short radio waves.
+
+The instruments available to him were not reliable enough for the work he wanted to do. So Bose designed new ways to control and detect these waves.
+
+His pioneering apparatus included horn antennas, waveguides and a sensitive crystal detector. These experiments helped open a new window into the millimetre-wave region.
+
+Bose also explored how waves behave. In one demonstration, thin metallic sheets placed between the pages of a railway timetable helped reveal polarization: the orientation of an electromagnetic wave.
+
+Today, some 5G networks use millimetre waves. Modern antenna arrays can shape and steer radio beams towards devices, adapting how signals travel through an environment.
+
+The technology is vastly more advanced, and modern 5G did not descend directly from Bose's instruments. But the electromagnetic science still connects his pioneering experiments to the wireless world around us.
+
+From a small laboratory in Calcutta to a connected world, the invisible waves continue their journey.
