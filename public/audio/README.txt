@@ -1,0 +1,1 @@
+Audio assets are not fabricated. Add the approved English female narration and licensed/original music/SFX here before implementing the final audio mix. Current workflow produces a picture-only MP4.
