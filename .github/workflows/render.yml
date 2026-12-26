@@ -1,0 +1,29 @@
+name: Render The Invisible Waves
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['src/**','scripts/**','package.json','.github/workflows/render.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm install
+      - name: Render seven scenes
+        run: npm run render-scenes
+      - name: Assemble MP4
+        run: npm run assemble
+      - uses: actions/upload-artifact@v4
+        with:
+          name: the-invisible-waves-picture
+          path: out/the-invisible-waves-picture.mp4
+          retention-days: 14
